@@ -25,8 +25,7 @@ _The all-in-one tool for editing Minecraft Worlds._
 |-------------|---------------|
 | Source      | Modrinth `N6n5dqoA` |
 | Open Source | No            |
-| Author      | [IMS](https://modrinth.com/user/DzLrfrbK), [jellysquid3](https://modrinth.com/user/TEZXhE2U)
-|
+| Author      | [IMS](https://modrinth.com/user/DzLrfrbK), [jellysquid3](https://modrinth.com/user/TEZXhE2U) |
 | Categories  | management, technology, utility            |
 
 **[Bad Horse Fix](https://modrinth.com/mod/A4pJeHgM)**
