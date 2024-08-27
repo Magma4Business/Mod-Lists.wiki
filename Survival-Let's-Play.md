@@ -145,8 +145,7 @@ _A Fabric mod designed to improve the chunk performance of Minecraft._
 |-------------|---------------|
 | Source      | Modrinth `VSNURh3q` |
 | Open Source | [Yes](https://github.com/RelativityMC/C2ME-fabric)            |
-| Author      | [Axiom](https://modrinth.com/user/arMNGAop), [Moulberry](https://modrinth.com/user/BLF3MwX8)
-|
+| Author      | [Axiom](https://modrinth.com/user/arMNGAop), [Moulberry](https://modrinth.com/user/BLF3MwX8) |
 | Categories  | optimization            |
 
 **[Continuity](https://modrinth.com/mod/1IjD5062)**
@@ -269,16 +268,6 @@ _This is a mod that enables usage of the Kotlin programming language for Fabric 
 | Author      | [Fuzs](https://modrinth.com/user/rHdGpxOA)            |
 | Categories  | library            |
 
-**[FancyMenu](https://modrinth.com/mod/Wq5SjeWM)**
-_Customize Minecraft's menus with ease!_
-
-|             |               |
-|-------------|---------------|
-| Source      | Modrinth `Wq5SjeWM` |
-| Open Source | [Yes](https://github.com/Keksuccino/FancyMenu)            |
-| Author      | [AnOpenSauceDev](https://modrinth.com/user/BACGcKBJ), [Steveplays](https://modrinth.com/user/90lgCfkO)            |
-| Categories  | utility            |
-
 **[fast-ip-ping](https://modrinth.com/mod/9mtu0sUO)**
 _Yeet the laggy reversed DNS lookup for pure IP server addresses_
 
@@ -346,8 +335,7 @@ _A highly customizable freecam mod._
 |-------------|---------------|
 | Source      | Modrinth `XeEZ3fK2` |
 | Open Source | [Yes](https://github.com/hashalite/Freecam)            |
-| Author      | [cominixo](https://modrinth.com/user/4myOoEuu), [TreyRuffy](https://modrinth.com/user/8ffpigk3)
-   |
+| Author      | [cominixo](https://modrinth.com/user/4myOoEuu), [TreyRuffy](https://modrinth.com/user/8ffpigk3)|
 | Categories  | utility            |
 
 **[Fusion (Connected Textures)](https://modrinth.com/mod/p19vrgc2)**
